@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/zv1.py
+!/requirements.txt
+!/tests/
+!/tests/test_receiver.py
+!/tests/requirements.txt
+!/.github/
+!/.github/workflows/
+!/.github/workflows/check.yml
